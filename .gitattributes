@@ -1,2 +1,2 @@
-*.html linguist-language=HTML
+*.html linguist-detectable=false
 *.css linguist-language=CSS
